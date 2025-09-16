@@ -89,10 +89,3 @@ jupyter notebook
 ```
 
 Open the main notebook file and run the cells in order. The notebook contains all the code and analysis from the project.
-
-## Author
-
-[William Arasirwa]
-
-```
-```
